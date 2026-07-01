@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FundSignal — Triage your leads before you touch them (Demo LP) | Apex ACQ</title>
+<link rel="stylesheet" href="apex-forest.css">
+<style>
+  .hero{background:linear-gradient(168deg,#0a0d10,#131b24);padding:54px 0 40px;}
+  .hero .display{font-size:64px;margin:14px 0 20px;}
+  .hero .sub{color:var(--dim);font-size:18px;max-width:560px;}
+  .hero .sub b{color:#fff;}
+  .heroflex{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start;}
+  @media(max-width:820px){.heroflex{grid-template-columns:1fr;}.hero .display{font-size:40px;}}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13px;color:var(--dim);font-weight:600;}
+  .trust .ck{color:var(--aqua);font-weight:800;}
+  .step{display:flex;gap:16px;align-items:flex-start;margin-bottom:20px;}
+  .step .n{font-family:'Anton';font-size:22px;color:#04222a;background:var(--aqua);width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;flex:none;}
+  .step h4{font-size:17px;color:#fff;}
+  .step p{color:var(--dim);font-size:14px;margin-top:3px;}
+  h2.big{font-family:'Anton';font-weight:400;text-transform:uppercase;font-size:34px;letter-spacing:.01em;}
+</style>
+</head>
+<body>
+
+<div class="mockbar">Mockup · FundSignal demo landing page — built on the Apex conversion system · illustrative</div>
+<div class="gradbar"></div>
+<div class="topbar"><div class="wrap">
+  <div class="brand"><div class="logo" style="border-color:var(--aqua);">F</div> <b>FUND<span>SIGNAL</span></b></div>
+  <div class="topnav"><a href="index.html">← GTM Kit</a><a>How it works</a><a>Pricing</a><a class="active" href="#demo">Book a demo</a></div>
+</div></div>
+
+<header class="hero">
+  <div class="wrap heroflex">
+    <div>
+      <div class="kicker">Broker triage · powered by buying-power AI</div>
+      <h1 class="display">Stop qualifying the 95 that'll <span class="aq">never fund.</span></h1>
+      <p class="sub">Only <b>3 to 5 out of every 100 mortgage leads</b> ever fund. You're doing that math by hand, every morning. FundSignal reads each lead, computes their real <b>buying power</b>, and hands you a ranked "call these first" list — before you've poured your coffee.</p>
+      <div class="trust">
+        <span><span class="ck">✓</span> Works with Arive, Floify &amp; BNTouch</span>
+        <span><span class="ck">✓</span> Estimate, never a pre-approval</span>
+        <span><span class="ck">✓</span> Set up in a day</span>
+      </div>
+    </div>
+    <div class="formcard" id="demo">
+      <div style="font-family:'Anton';text-transform:uppercase;font-size:22px;color:var(--ink);">See it on your leads</div>
+      <div style="color:var(--gray);font-size:13.5px;margin:4px 0 14px;">Book a 15-min demo. We'll triage a batch of your real leads live.</div>
+      <div class="field"><label>Your name</label><input placeholder="First &amp; last"></div>
+      <div class="field"><label>Brokerage</label><input placeholder="Shop name"></div>
+      <div class="field"><label>Work email</label><input placeholder="you@brokerage.com"></div>
+      <div class="field"><label>Roughly how many leads/month?</label><select><option>Under 100</option><option>100–300</option><option>300–800</option><option>800+</option></select></div>
+      <button class="btn btn-aqua" style="width:100%;justify-content:center;">Book my demo →</button>
+      <div style="text-align:center;font-size:12px;color:var(--gray);margin-top:10px;">No card. No pressure. Just see it work.</div>
+    </div>
+  </div>
+</header>
+
+<!-- STAT STRIP -->
+<section style="padding:30px 0;border-bottom:1px solid var(--line);">
+  <div class="wrap grid4">
+    <div class="stat" style="background:var(--panel);border:1px solid var(--line);"><div class="num" style="font-size:34px;color:var(--aqua);">3–5%</div><div style="font-size:12.5px;color:var(--dim);margin-top:6px;">of leads ever fund — the rest is wasted effort</div></div>
+    <div class="stat" style="background:var(--panel);border:1px solid var(--line);"><div class="num" style="font-size:34px;color:var(--aqua);">21×</div><div style="font-size:12.5px;color:var(--dim);margin-top:6px;">more likely to convert when you reach a real buyer &lt;5 min</div></div>
+    <div class="stat" style="background:var(--panel);border:1px solid var(--line);"><div class="num" style="font-size:34px;color:var(--aqua);">10+ hrs</div><div style="font-size:12.5px;color:var(--dim);margin-top:6px;">a week the average shop spends pre-qualifying by hand</div></div>
+    <div class="stat" style="background:var(--panel);border:1px solid var(--line);"><div class="num" style="font-size:34px;color:var(--aqua);">Minutes</div><div style="font-size:12.5px;color:var(--dim);margin-top:6px;">to know who's real — instead of days</div></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap" style="max-width:900px;">
+    <div class="kicker">How it works</div>
+    <h2 class="big" style="margin:10px 0 26px;">From raw lead to ranked shortlist</h2>
+    <div class="grid2">
+      <div>
+        <div class="step"><div class="n">1</div><div><h4>The lead comes in</h4><p>From your ads, your site, wherever. FundSignal auto-collects their situation — no extra work from you.</p></div></div>
+        <div class="step"><div class="n">2</div><div><h4>The engine computes buying power</h4><p>Income, debts, credit signals → an estimate of what they can actually afford, in seconds.</p></div></div>
+      </div>
+      <div>
+        <div class="step"><div class="n">3</div><div><h4>It ranks who's real</h4><p>Every lead gets a fund-likelihood score and a call / nurture / pass action. The 95% that won't fund get filtered out of your morning.</p></div></div>
+        <div class="step"><div class="n">4</div><div><h4>You call the right ones first</h4><p>A clean "call these first" shortlist lands in your pipeline (and your CRM). Speed-to-lead on the buyers that matter.</p></div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:20px;"><a class="btn btn-ghost" href="dashboard.html">See the product in action →</a></div>
+  </div>
+</section>
+
+<!-- COMPLIANCE / TRUST -->
+<section style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap grid3">
+    <div><div class="kicker">Compliance-first</div><p style="color:var(--dim);font-size:14px;margin-top:8px;">Every figure is a <b style="color:#fff;">buying-power estimate</b> to help you prioritise, never a pre-approval or credit decision. Built to respect fair-lending and borrower data privacy from day one.</p></div>
+    <div><div class="kicker">Rides your stack</div><p style="color:var(--dim);font-size:14px;margin-top:8px;">Feeds ranked leads straight into <b style="color:#fff;">Arive, Floify or BNTouch</b> — no new tool to babysit, no double entry.</p></div>
+    <div><div class="kicker">Live in a day</div><p style="color:var(--dim);font-size:14px;margin-top:8px;">We set it up with you, on your leads. You see the hours-saved and the shortlist working <b style="color:#fff;">the same week.</b></p></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="text-align:center;">
+  <div class="wrap" style="max-width:720px;">
+    <h2 class="display" style="font-size:44px;">Get your mornings back.</h2>
+    <p style="color:var(--dim);font-size:17px;margin:14px 0 22px;">See FundSignal triage a batch of your real leads, live. 15 minutes. No card.</p>
+    <a class="btn btn-aqua btn" href="#demo" style="font-size:16px;padding:15px 28px;">Book my demo →</a>
+  </div>
+</section>
+
+<div class="foot">
+  <b>FundSignal</b> demo landing page · built by Apex ACQ · Confidential
+  <div class="fnote">Illustrative mockup. Stats: MBA lead-to-funded conversion, speed-to-lead research. "Buying power" is an estimate, not a pre-approval.</div>
+</div>
+<div class="watermark">Demo · Illustrative</div>
+</body>
+</html>

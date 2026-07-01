@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FundSignal — Broker Triage (Product Mockup) | Apex ACQ</title>
+<link rel="stylesheet" href="apex-forest.css">
+<style>
+  .dhead{background:var(--black);border-bottom:1px solid #1a2027;}
+  .dhead .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;}
+  .dhead .left{display:flex;align-items:center;gap:12px;}
+  .dhead .prod{font-weight:800;letter-spacing:.14em;font-size:13px;}
+  .dhead .prod span{color:var(--aqua);}
+  .dhead .dnav{display:flex;gap:18px;font-size:13px;font-weight:600;color:var(--dim);}
+  .dhead .dnav a.active{color:#fff;}
+  .dhead .right{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--dim2);}
+  .live{display:inline-flex;align-items:center;gap:7px;border:1px solid #3a2320;color:#e5645c;border-radius:20px;padding:5px 11px;font-weight:800;font-size:11px;letter-spacing:.06em;}
+  .live .dot{width:8px;height:8px;border-radius:50%;background:#e5645c;}
+  h2.sec{font-family:'Anton';font-weight:400;text-transform:uppercase;font-size:20px;letter-spacing:.02em;}
+  .bp{font-family:'Anton';}
+  .flbar{height:7px;border-radius:4px;background:#20272e;overflow:hidden;width:88px;display:inline-block;vertical-align:middle;}
+  .flbar i{display:block;height:100%;}
+  .rank{font-family:'Anton';font-size:18px;color:var(--dim2);width:22px;}
+  .avatar{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#04222a;font-size:13px;flex:none;}
+  .donut{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--good) 0 26%, var(--aqua) 26% 65%, var(--dim2) 65% 100%);display:flex;align-items:center;justify-content:center;margin:0 auto;}
+  .donut .hole{width:96px;height:96px;border-radius:50%;background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .donut .hole b{font-family:'Anton';font-size:30px;line-height:1;}
+  .donut .hole span{font-size:10px;color:var(--dim2);letter-spacing:.08em;text-transform:uppercase;margin-top:4px;}
+  .leg{display:flex;align-items:center;gap:8px;font-size:13px;margin-top:10px;}
+  .leg .sw{width:11px;height:11px;border-radius:3px;flex:none;}
+</style>
+</head>
+<body>
+
+<div class="mockbar">Mockup · FundSignal broker triage — sample morning queue · all borrowers &amp; numbers illustrative</div>
+<div class="gradbar"></div>
+
+<div class="dhead"><div class="wrap">
+  <div class="left">
+    <div class="prod">FUND<span>SIGNAL</span></div>
+    <div class="dnav" style="margin-left:20px;"><a class="active">Triage</a><a>Pipeline</a><a>Reports</a><a>Settings</a></div>
+  </div>
+  <div class="right">
+    <span>Rob Delgado · Summit Mortgage</span>
+    <span class="live"><span class="dot"></span> AUTO-SCORING</span>
+  </div>
+</div></div>
+
+<div class="wrap" style="padding-top:24px;">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+    <h1 class="display" style="font-size:34px;">Your morning queue</h1>
+    <div style="color:var(--dim);font-size:13px;">Thursday · 23 new leads scored overnight · <b style="color:var(--aqua);">6 worth calling first</b></div>
+  </div>
+
+  <!-- STATUS ROW -->
+  <div class="checkrow" style="margin:14px 0 18px;">
+    <span class="lbl">Engine</span>
+    <span><span class="ck">✓</span> Auto-intake ON</span>
+    <span><span class="ck">✓</span> Buying-power computed · 23/23</span>
+    <span><span class="ck">✓</span> Arive synced</span>
+    <span><span class="ck">✓</span> Speed-to-lead armed</span>
+    <span style="color:var(--dim2);">Last score: 34s ago</span>
+  </div>
+
+  <!-- KPI STRIP -->
+  <div class="kpirow" style="grid-template-columns:repeat(4,1fr);">
+    <div class="kpi"><div class="kl">New leads today</div><div class="kv">23</div><div class="kd">overnight + this AM</div></div>
+    <div class="kpi"><div class="kl">Real buyers (≥70%)</div><div class="kv" style="color:var(--good);">6</div><div class="kd"><b>call these first</b></div></div>
+    <div class="kpi"><div class="kl">Hours saved this week</div><div class="kv">11.5<small>h</small></div><div class="kd">vs qualifying by hand</div></div>
+    <div class="kpi"><div class="kl">Avg buying power · qualified</div><div class="kv"><small>$</small>548<small>K</small></div><div class="kd">across the 6 real buyers</div></div>
+  </div>
+
+  <!-- WARN CALLOUT -->
+  <div class="callout warn" style="margin:16px 0;">
+    <div class="ck">Triage flag</div>
+    <p style="margin:2px 0 0;font-size:14px;"><b style="color:#fff;">8 of 23 leads scored below fund-threshold</b> — thin files, high DTI, or bot-like intake. FundSignal filtered them to <b>Pass</b> so you don't spend the morning on the 95% that never fund. Two were incomplete/accidental submits.</p>
+  </div>
+</div>
+
+<!-- MAIN GRID -->
+<div class="wrap" style="display:grid;grid-template-columns:1fr 320px;gap:18px;padding-bottom:44px;">
+
+  <!-- LEFT: ranked leads -->
+  <div class="card">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+      <h2 class="sec">Call these first &nbsp;<span style="color:var(--dim2);font-size:12px;font-family:Inter;">ranked by fund-likelihood</span></h2>
+      <span class="pill pill-dim">23 scored</span>
+    </div>
+    <table class="dt">
+      <tr><th></th><th>Borrower</th><th>Buying power</th><th>Fund-likelihood</th><th>Signal</th><th>Action</th></tr>
+      <tr>
+        <td class="rank">1</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#57c7df;">PS</div><div><div class="lead">Priya &amp; Sam Shah</div><div class="sub">Instant form · 2h ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;">$845K</td>
+        <td><span style="color:var(--good);font-weight:800;">91%</span> <span class="flbar"><i style="width:91%;background:var(--good);"></i></span></td>
+        <td style="font-size:13px;">Dual income · large down · 24% DTI</td>
+        <td><span class="pill pill-good">Call now</span></td>
+      </tr>
+      <tr>
+        <td class="rank">2</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#57c7df;">MT</div><div><div class="lead">Marcus Trent</div><div class="sub">Google · 40m ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;">$612K</td>
+        <td><span style="color:var(--good);font-weight:800;">88%</span> <span class="flbar"><i style="width:88%;background:var(--good);"></i></span></td>
+        <td style="font-size:13px;">W2 · 780 credit · 28% DTI</td>
+        <td><span class="pill pill-good">Call now</span></td>
+      </tr>
+      <tr>
+        <td class="rank">3</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#57c7df;">DR</div><div><div class="lead">Dylan Rourke</div><div class="sub">Referral · 5h ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;">$430K</td>
+        <td><span style="color:var(--good);font-weight:800;">76%</span> <span class="flbar"><i style="width:76%;background:var(--good);"></i></span></td>
+        <td style="font-size:13px;">Self-employed · 2yr history · strong</td>
+        <td><span class="pill pill-good">Call now</span></td>
+      </tr>
+      <tr>
+        <td class="rank">4</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#4fb6cc;">TN</div><div><div class="lead">The Nguyens</div><div class="sub">Instant form · 3h ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;">$520K</td>
+        <td><span style="color:var(--aqua);font-weight:800;">66%</span> <span class="flbar"><i style="width:66%;background:var(--aqua);"></i></span></td>
+        <td style="font-size:13px;">Good income · thin credit file</td>
+        <td><span class="pill pill-aqua">Nurture</span></td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#4fb6cc;">JM</div><div><div class="lead">Jordan Mills</div><div class="sub">Google · 6h ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;">$310K</td>
+        <td><span style="color:var(--aqua);font-weight:800;">41%</span> <span class="flbar"><i style="width:41%;background:var(--aqua);"></i></span></td>
+        <td style="font-size:13px;">High DTI · recent job change</td>
+        <td><span class="pill pill-aqua">Nurture</span></td>
+      </tr>
+      <tr style="opacity:.72;">
+        <td class="rank">6</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#3a444d;color:#cfd7dc;">CL</div><div><div class="lead">Casey Lund</div><div class="sub">Instant form · 8h ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;color:var(--dim);">$180K</td>
+        <td><span style="color:var(--dim);font-weight:800;">22%</span> <span class="flbar"><i style="width:22%;background:var(--dim2);"></i></span></td>
+        <td style="font-size:13px;">Credit below threshold</td>
+        <td><span class="pill pill-dim">Pass</span></td>
+      </tr>
+      <tr style="opacity:.6;">
+        <td class="rank">7</td>
+        <td><div style="display:flex;align-items:center;gap:10px;"><div class="avatar" style="background:#3a444d;color:#cfd7dc;">S?</div><div><div class="lead">Sam W.</div><div class="sub">Instant form · 9h ago</div></div></div></td>
+        <td class="bp" style="font-size:18px;color:var(--dim);">—</td>
+        <td><span style="color:var(--dim);font-weight:800;">8%</span> <span class="flbar"><i style="width:8%;background:var(--dim2);"></i></span></td>
+        <td style="font-size:13px;">Incomplete · bot-like / accidental</td>
+        <td><span class="pill pill-dim">Pass</span></td>
+      </tr>
+    </table>
+    <div style="text-align:center;margin-top:14px;color:var(--dim2);font-size:12.5px;">+ 16 more scored below · <span style="color:var(--aqua);">show all 23</span></div>
+  </div>
+
+  <!-- RIGHT RAIL -->
+  <div>
+    <div class="card" style="margin-bottom:16px;">
+      <h2 class="sec" style="font-size:16px;margin-bottom:16px;">Today's triage</h2>
+      <div class="donut"><div class="hole"><b>23</b><span>scored</span></div></div>
+      <div class="leg"><span class="sw" style="background:var(--good);"></span> <b style="color:#fff;">6</b>&nbsp; Call now &nbsp;<span style="color:var(--dim2);">real buyers</span></div>
+      <div class="leg"><span class="sw" style="background:var(--aqua);"></span> <b style="color:#fff;">9</b>&nbsp; Nurture &nbsp;<span style="color:var(--dim2);">not ready yet</span></div>
+      <div class="leg"><span class="sw" style="background:var(--dim2);"></span> <b style="color:#fff;">8</b>&nbsp; Pass &nbsp;<span style="color:var(--dim2);">won't fund</span></div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <div class="kl" style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--dim2);">Time saved · this week</div>
+      <div class="num" style="font-size:44px;line-height:1;margin:8px 0 4px;">11.5<small style="font-size:22px;color:var(--aqua);">h</small></div>
+      <div style="color:var(--dim);font-size:13px;">≈ 92 leads auto-qualified instead of by hand, at ~7.5 min each.</div>
+    </div>
+
+    <div class="callout">
+      <div class="ck">Why "buying power," not "pre-approval"</div>
+      <p style="margin:2px 0 0;font-size:13px;color:var(--dim);">Every figure is an <b style="color:#fff;">estimate</b> to help you prioritise — never a credit decision or approval. Compliance-safe by design.</p>
+    </div>
+  </div>
+</div>
+
+<div class="foot">
+  <b>FundSignal</b> product mockup · built by Apex ACQ · Confidential
+  <div class="fnote">Illustrative sample data. "Buying power" is an estimate for lead prioritisation, not a pre-approval or credit decision.</div>
+</div>
+<div class="watermark">Demo · Illustrative</div>
+</body>
+</html>
